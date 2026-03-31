@@ -11,7 +11,7 @@ This project demonstrates a complete data engineering flow:
 4. *Visualize Results* with Matplotlib
 5. *Save Outputs* as CSV and PNG
 6. *Log Entire Process* with Python’s logging module
-7. echnologies Used
+7. Technologies Used
 - Python 3
 - requests
 - pandas
